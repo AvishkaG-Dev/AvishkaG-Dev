@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/avishka-chanaka-397148229"><img src="https://img.shields.io/badge/LinkedIn-1F3A68?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://www.hackerrank.com/avishka_chanaka"><img src="https://img.shields.io/badge/HackerRank-1F3A68?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
   <a href="https://fb.com/avishka.chanaka"><img src="https://img.shields.io/badge/Facebook-1F3A68?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="https://instagram.com/avishka.chanaka"><img src="https://img.shields.io/badge/Instagram-1F3A68?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.instagram.com/avishka_chanaka_"><img src="https://img.shields.io/badge/Instagram-1F3A68?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
 ## 👋 About me
