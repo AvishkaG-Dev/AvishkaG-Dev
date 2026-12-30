@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://avishka-chanaka.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F3A68?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://avishka-gamage.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F3A68?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/avishka-chanaka-397148229"><img src="https://img.shields.io/badge/LinkedIn-1F3A68?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://www.hackerrank.com/avishka_chanaka"><img src="https://img.shields.io/badge/HackerRank-1F3A68?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
   <a href="https://fb.com/avishka.chanaka"><img src="https://img.shields.io/badge/Facebook-1F3A68?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
@@ -171,7 +171,7 @@ Number generation, search, reservation and scheduling services for Dialog.<br/>
 | Project | Built with | Links |
 |:--|:--|:--|
 | **Cricket Scorer** | TypeScript | [Code](https://github.com/AvishkaG-Dev/CricketScorer) · [Live](https://cricket-scorer-nine.vercel.app) |
-| **Portfolio** | TypeScript | [Code](https://github.com/AvishkaG-Dev/Portfolio-v2) · [Live](https://avishka-chanaka.vercel.app/) |
+| **Portfolio** | TypeScript | [Code](https://github.com/AvishkaG-Dev/Portfolio-v2) · [Live](https://avishka-gamage.vercel.app/) |
 | **Capex App** | | [Live](https://capex-xi.vercel.app/) |
 | **Real-time face recognition** | Python | [Code](https://github.com/AvishkaG-Dev/RealTimeFaceReconition) |
 | **EAD Web** | TypeScript | [Code](https://github.com/AvishkaG-Dev/EAD_WEB) |
